@@ -1,4 +1,4 @@
-1 # Intro
+# 1 Intro
 In this exercise, you will be adding a client and a server to your program using sockets. The client
 represents a driver, which registers to the 'Taxi Center', and gets trips based on its location. The server
 is left with the rest of the logic from the previous exercise. This exercise you will use UDP connection
